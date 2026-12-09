@@ -33,11 +33,10 @@
    "outbounds": [
     "auto",
     "01-未知-vless",
-    "02-Russian FederationMoscow-vless",
-    "03-意大利Milan-ss",
-    "04-白俄罗斯Minsk-vless",
-    "05-阿联酋Fujairah-vless",
-    "06-美国St.Louis-vmess",
+    "02-未知-vless",
+    "03-未知-vless",
+    "04-阿联酋Fujairah-vless",
+    "05-阿联酋Dubai-vless",
     "direct"
    ],
    "default": "auto"
@@ -47,11 +46,10 @@
    "tag": "auto",
    "outbounds": [
     "01-未知-vless",
-    "02-Russian FederationMoscow-vless",
-    "03-意大利Milan-ss",
-    "04-白俄罗斯Minsk-vless",
-    "05-阿联酋Fujairah-vless",
-    "06-美国St.Louis-vmess"
+    "02-未知-vless",
+    "03-未知-vless",
+    "04-阿联酋Fujairah-vless",
+    "05-阿联酋Dubai-vless"
    ],
    "url": "https://www.google.com/generate_204",
    "interval": "10m",
@@ -59,58 +57,45 @@
   },
   {
    "type": "vless",
-   "server": "172.64.154.113",
-   "server_port": 8443,
-   "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
-   "tls": {
-    "enabled": true,
-    "server_name": "freeceshi6.frii.site"
-   },
+   "server": "104.18.109.147",
+   "server_port": 2052,
+   "uuid": "c29d39bd-92a4-45db-bb61-56013998617c",
    "transport": {
     "type": "ws",
-    "path": "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome",
+    "path": "/Telegram-XV2ry2?ed=2048",
     "headers": {
-     "Host": "freeceshi6.frii.site"
+     "Host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
     }
    },
    "tag": "01-未知-vless"
   },
   {
    "type": "vless",
-   "server": "vps3.nemnogogo.com",
-   "server_port": 443,
-   "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
-   "tls": {
-    "enabled": true,
-    "server_name": "vps3.nemnogogo.com",
-    "alpn": [
-     "h2"
-    ],
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
+   "server": "104.26.13.31",
+   "server_port": 8080,
+   "uuid": "3e06b1db-2efb-446e-ba2d-68850dfd2f9d",
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
     }
    },
-   "transport": {
-    "type": "grpc",
-    "service_name": "mobile.api.Event"
-   },
-   "tag": "02-Russian FederationMoscow-vless"
-  },
-  {
-   "type": "shadowsocks",
-   "server": "202.50.253.45",
-   "server_port": 19999,
-   "method": "aes-256-gcm",
-   "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-   "tag": "03-意大利Milan-ss"
+   "tag": "02-未知-vless"
   },
   {
    "type": "vless",
-   "server": "178.172.227.124",
-   "server_port": 10443,
-   "uuid": "1af36694-b548-4b18-89a0-bc076eab4ed7",
-   "tag": "04-白俄罗斯Minsk-vless"
+   "server": "www.gov.se",
+   "server_port": 8080,
+   "uuid": "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf",
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
+    }
+   },
+   "tag": "03-未知-vless"
   },
   {
    "type": "vless",
@@ -124,27 +109,21 @@
      "Host": "95.174.68.188"
     }
    },
-   "tag": "05-阿联酋Fujairah-vless"
+   "tag": "04-阿联酋Fujairah-vless"
   },
   {
-   "type": "vmess",
-   "server": "104.17.77.77",
-   "server_port": 8443,
-   "uuid": "60441548-b68e-43b2-8191-e3b884be4b3c",
-   "alter_id": 0,
-   "security": "auto",
-   "tls": {
-    "enabled": true,
-    "server_name": "v2ray1.dozapp.xyz"
-   },
+   "type": "vless",
+   "server": "84.235.244.108",
+   "server_port": 22573,
+   "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
    "transport": {
     "type": "ws",
-    "path": "/lMnsZUN4/",
+    "path": "/",
     "headers": {
-     "Host": "v2ray1.dozapp.xyz"
+     "Host": "uae.unixzone.us"
     }
    },
-   "tag": "06-美国St.Louis-vmess"
+   "tag": "05-阿联酋Dubai-vless"
   },
   {
    "type": "direct",
