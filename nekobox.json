@@ -32,9 +32,11 @@
    "tag": "proxy",
    "outbounds": [
     "auto",
-    "01-阿联酋Fujairah-vless",
-    "02-阿联酋Dubai-vless",
-    "03-荷兰Amsterdam-vless",
+    "01-未知-vless",
+    "02-未知-vless",
+    "03-未知-vless",
+    "04-荷兰Amsterdam-vless",
+    "05-阿联酋Fujairah-vless",
     "direct"
    ],
    "default": "auto"
@@ -43,13 +45,78 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "01-阿联酋Fujairah-vless",
-    "02-阿联酋Dubai-vless",
-    "03-荷兰Amsterdam-vless"
+    "01-未知-vless",
+    "02-未知-vless",
+    "03-未知-vless",
+    "04-荷兰Amsterdam-vless",
+    "05-阿联酋Fujairah-vless"
    ],
    "url": "https://www.google.com/generate_204",
    "interval": "10m",
    "tolerance": 150
+  },
+  {
+   "type": "vless",
+   "server": "104.26.13.31",
+   "server_port": 8080,
+   "uuid": "3e06b1db-2efb-446e-ba2d-68850dfd2f9d",
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
+    }
+   },
+   "tag": "01-未知-vless"
+  },
+  {
+   "type": "vless",
+   "server": "www.gov.se",
+   "server_port": 8080,
+   "uuid": "989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf",
+   "transport": {
+    "type": "ws",
+    "path": "/",
+    "headers": {
+     "Host": "sdf23g-billowing-moon-348e.mzm468gc.workers.dev"
+    }
+   },
+   "tag": "02-未知-vless"
+  },
+  {
+   "type": "vless",
+   "server": "104.18.109.147",
+   "server_port": 2052,
+   "uuid": "c29d39bd-92a4-45db-bb61-56013998617c",
+   "transport": {
+    "type": "ws",
+    "path": "/Telegram-XV2ry2?ed=2048",
+    "headers": {
+     "Host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+    }
+   },
+   "tag": "03-未知-vless"
+  },
+  {
+   "type": "vless",
+   "server": "5d0319t.nl7.h1clayd.click",
+   "server_port": 443,
+   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+   "tls": {
+    "enabled": true,
+    "server_name": "5d0319t.nl7.h1clayd.click",
+    "insecure": true,
+    "utls": {
+     "enabled": true,
+     "fingerprint": "firefox"
+    },
+    "reality": {
+     "enabled": true,
+     "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+     "short_id": "361d0dd59c70516f"
+    }
+   },
+   "tag": "04-荷兰Amsterdam-vless"
   },
   {
    "type": "vless",
@@ -63,41 +130,7 @@
      "Host": "95.174.68.188"
     }
    },
-   "tag": "01-阿联酋Fujairah-vless"
-  },
-  {
-   "type": "vless",
-   "server": "84.235.244.108",
-   "server_port": 22573,
-   "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "uae.unixzone.us"
-    }
-   },
-   "tag": "02-阿联酋Dubai-vless"
-  },
-  {
-   "type": "vless",
-   "server": "5d0319t.nl7.h1clayd.click",
-   "server_port": 443,
-   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-   "tls": {
-    "enabled": true,
-    "server_name": "5d0319t.nl7.h1clayd.click",
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
-     "short_id": "361d0dd59c70516f"
-    }
-   },
-   "tag": "03-荷兰Amsterdam-vless"
+   "tag": "05-阿联酋Fujairah-vless"
   },
   {
    "type": "direct",
