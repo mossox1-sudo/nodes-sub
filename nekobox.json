@@ -32,12 +32,7 @@
    "tag": "proxy",
    "outbounds": [
     "auto",
-    "01-未知-vless",
-    "02-未知-vless",
-    "03-未知-ss",
-    "04-德国Nuremberg-vless",
-    "05-荷兰Amsterdam-vless",
-    "06-阿联酋Fujairah-vless",
+    "01-意大利Milan-ss",
     "direct"
    ],
    "default": "auto"
@@ -46,44 +41,11 @@
    "type": "urltest",
    "tag": "auto",
    "outbounds": [
-    "01-未知-vless",
-    "02-未知-vless",
-    "03-未知-ss",
-    "04-德国Nuremberg-vless",
-    "05-荷兰Amsterdam-vless",
-    "06-阿联酋Fujairah-vless"
+    "01-意大利Milan-ss"
    ],
    "url": "https://www.google.com/generate_204",
    "interval": "10m",
    "tolerance": 150
-  },
-  {
-   "type": "vless",
-   "server": "104.26.13.31",
-   "server_port": 8080,
-   "uuid": "3e06b1db-2efb-446e-ba2d-68850dfd2f9d",
-   "transport": {
-    "type": "ws",
-    "path": "/",
-    "headers": {
-     "Host": "bdfba-cool-tree-b580.v8fz4kbv.workers.dev"
-    }
-   },
-   "tag": "01-未知-vless"
-  },
-  {
-   "type": "vless",
-   "server": "104.18.109.147",
-   "server_port": 2052,
-   "uuid": "c29d39bd-92a4-45db-bb61-56013998617c",
-   "transport": {
-    "type": "ws",
-    "path": "/Telegram-XV2ry2?ed=2048",
-    "headers": {
-     "Host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-    }
-   },
-   "tag": "02-未知-vless"
   },
   {
    "type": "shadowsocks",
@@ -91,49 +53,7 @@
    "server_port": 19999,
    "method": "aes-256-gcm",
    "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-   "tag": "03-未知-ss"
-  },
-  {
-   "type": "vless",
-   "server": "159.195.207.238",
-   "server_port": 49313,
-   "uuid": "855c7aaa-e7d6-463e-971e-d36032744428",
-   "tag": "04-德国Nuremberg-vless"
-  },
-  {
-   "type": "vless",
-   "server": "5d0319t.nl7.h1clayd.click",
-   "server_port": 443,
-   "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-   "tls": {
-    "enabled": true,
-    "server_name": "5d0319t.nl7.h1clayd.click",
-    "insecure": true,
-    "utls": {
-     "enabled": true,
-     "fingerprint": "firefox"
-    },
-    "reality": {
-     "enabled": true,
-     "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
-     "short_id": "361d0dd59c70516f"
-    }
-   },
-   "tag": "05-荷兰Amsterdam-vless"
-  },
-  {
-   "type": "vless",
-   "server": "95.174.68.188",
-   "server_port": 14430,
-   "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-   "transport": {
-    "type": "ws",
-    "path": "/vless",
-    "headers": {
-     "Host": "95.174.68.188"
-    }
-   },
-   "tag": "06-阿联酋Fujairah-vless"
+   "tag": "01-意大利Milan-ss"
   },
   {
    "type": "direct",
